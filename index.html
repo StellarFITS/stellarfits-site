@@ -33,6 +33,11 @@
     .btn small { display: block; font-weight: 500; font-size: .85rem; margin-top: .1rem; }
     .facts { margin: .9rem auto 0; color: var(--muted); font-size: .9rem; }
     .facts a { color: var(--soft); }
+    .quicklinks { margin: 1.1rem auto 0; font-size: 1.05rem; font-weight: 500; line-height: 1.9; color: var(--muted); }
+    .quicklinks a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 1px;
+                    white-space: nowrap; }
+    .quicklinks a:hover { color: var(--coral); border-bottom-color: var(--coral); }
+    .quicklinks .dot { margin: 0 .2rem; }
     .sha { font-family: Consolas, monospace; font-size: .78rem; word-break: break-all; color: var(--muted);
            margin: .35rem auto 0; max-width: 40rem; }
     .warn { max-width: 38rem; margin: 1rem auto 0; font-size: .9rem; color: var(--soft); }
@@ -68,8 +73,7 @@
 
     <div class="download">
       <a class="btn" href="https://github.com/StellarFITS/stellarfits-site/releases/latest/download/StellarFITS-Setup.exe">Download StellarFITS<small>free &middot; 53 MB &middot; StellarFITS-Setup.exe</small></a>
-      <p class="facts"><a href="install.html">Installation guide</a> &middot; <a href="guide.html">User guide</a>
-        &middot; <a href="faq.html">FAQ</a> &middot; <a href="whatsnew.html">What's new</a> &middot; <a href="#beta">About this beta</a> &middot; <a href="#next">What's next</a></p>
+      <p class="quicklinks"><a href="install.html">Installation guide</a> <span class="dot">&middot;</span> <a href="guide.html">User guide</a> <span class="dot">&middot;</span> <a href="faq.html">FAQ</a> <span class="dot">&middot;</span> <a href="whatsnew.html">What's new</a> <span class="dot">&middot;</span> <a href="#beta">About this beta</a> <span class="dot">&middot;</span> <a href="#next">What's next</a></p>
       <p class="facts"><b>New in beta 2:</b> StarNet2 fixes, rotate / flip, a preview of the information text before you
         export, and all your presets in the starting looks. <a href="whatsnew.html">All the changes&hellip;</a></p>
       <p class="sha">SHA-256: 18DFFABBA0D5661C33232018EE8A22A919A29E710495ED9EDDE3D4110AA53CE1</p>
