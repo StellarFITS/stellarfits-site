@@ -38,6 +38,18 @@
                     white-space: nowrap; }
     .quicklinks a:hover { color: var(--coral); border-bottom-color: var(--coral); }
     .quicklinks .dot { margin: 0 .2rem; }
+    .newtag { display: inline-block; background: var(--coral); color: #1a0d08; font-size: .68rem; font-weight: 800;
+              letter-spacing: .08em; padding: .12rem .45rem; border-radius: 999px; vertical-align: .15em; margin-left: .3rem; }
+    .newbox { max-width: 36rem; margin: 1.4rem auto 0; text-align: left; background: var(--panel);
+              border: 1px solid rgba(255, 138, 92, .6); border-radius: 12px; padding: 1rem 1.3rem 1.1rem;
+              box-shadow: 0 0 28px rgba(255, 138, 92, .12); }
+    .newbox h3 { margin: 0 0 .5rem; font-size: 1.1rem; color: #fff; }
+    .newbox h3 .when { font-weight: 400; font-size: .85rem; color: var(--muted); margin-left: .3rem; }
+    .newbox ul { margin: 0; padding-left: 1.2rem; color: var(--soft); font-size: .95rem; }
+    .newbox li { margin: .15rem 0; }
+    .newbox .more { margin: .75rem 0 0; font-size: .95rem; }
+    .newbox .more a { color: var(--coral); font-weight: 600; text-decoration: none; margin-right: 1.2rem; white-space: nowrap; }
+    .newbox .more a:hover { text-decoration: underline; }
     .sha { font-family: Consolas, monospace; font-size: .78rem; word-break: break-all; color: var(--muted);
            margin: .35rem auto 0; max-width: 40rem; }
     .warn { max-width: 38rem; margin: 1rem auto 0; font-size: .9rem; color: var(--soft); }
@@ -73,9 +85,17 @@
 
     <div class="download">
       <a class="btn" href="https://github.com/StellarFITS/stellarfits-site/releases/latest/download/StellarFITS-Setup.exe">Download StellarFITS<small>free &middot; 53 MB &middot; StellarFITS-Setup.exe</small></a>
-      <p class="quicklinks"><a href="install.html">Installation guide</a> <span class="dot">&middot;</span> <a href="guide.html">User guide</a> <span class="dot">&middot;</span> <a href="faq.html">FAQ</a> <span class="dot">&middot;</span> <a href="whatsnew.html">What's new</a> <span class="dot">&middot;</span> <a href="#beta">About this beta</a> <span class="dot">&middot;</span> <a href="#next">What's next</a></p>
-      <p class="facts"><b>New in beta 2:</b> StarNet2 fixes, rotate / flip, a preview of the information text before you
-        export, and all your presets in the starting looks. <a href="whatsnew.html">All the changes&hellip;</a></p>
+      <p class="quicklinks"><a href="install.html">Installation guide</a> <span class="dot">&middot;</span> <a href="guide.html">User guide</a> <span class="dot">&middot;</span> <a href="faq.html">FAQ</a> <span class="dot">&middot;</span> <a href="whatsnew.html">What's new</a><span class="newtag">NEW</span> <span class="dot">&middot;</span> <a href="#beta">About this beta</a> <span class="dot">&middot;</span> <a href="#next">What's next</a></p>
+      <div class="newbox">
+        <h3><span class="newtag" style="margin:0 .4rem 0 0">NEW</span>Beta 2 is out <span class="when">1 December 2026</span></h3>
+        <ul>
+          <li>StarNet2 problems no longer stop the preview, and more StarNet versions work</li>
+          <li>Rotate / flip your picture - for targets that come out upside down</li>
+          <li>See the information text on your picture before you export</li>
+          <li>The starting looks show all your own presets, and appear much faster</li>
+        </ul>
+        <p class="more"><a href="whatsnew.html">See all the changes &rarr;</a> <a href="https://github.com/StellarFITS/stellarfits-site/releases/latest">Release notes on GitHub &rarr;</a></p>
+      </div>
       <p class="sha">SHA-256: 18DFFABBA0D5661C33232018EE8A22A919A29E710495ED9EDDE3D4110AA53CE1</p>
       <p class="warn">Windows may say <b>"Windows protected your PC"</b> - that's normal for new programs that
         aren't signed yet. Click <b>More info</b>, then <b>Run anyway</b>. The installation guide shows each step.</p>
