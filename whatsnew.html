@@ -57,6 +57,7 @@
     @media (max-width: 30rem) { h1 { font-size: 2.3rem; } .btn { font-size: 1.1rem; padding: .9rem 1.6rem; } }
       .rel h2 { text-align: left; margin: 2.2rem 0 .2rem; }
     .rel .when { color: var(--muted); margin: 0 0 .6rem; }
+    .rel .thanks { color: var(--muted); font-style: italic; margin-top: .8rem; }
     .rel h3 { color: #fff; margin: 1rem 0 .3rem; font-size: 1.05rem; }
     .rel ul { color: var(--soft); margin: .2rem 0; padding-left: 1.2rem; }
     .rel li { margin: .25rem 0; }
@@ -72,6 +73,31 @@
   </section>
   <p class="facts" style="text-align:center; max-width:40rem; margin:0 auto">Each version, what changed - most of it
     asked for or reported by you. Thank you to everyone who sends feedback and FITS files!</p>
+
+  <section class="rel">
+    <h2>Beta 3 <small>(0.9 beta 3)</small></h2>
+    <p class="when">December 2026 - a small update</p>
+    <h3>Fixed</h3>
+    <ul>
+      <li>With StarNet2 builds that can't save FITS files, beta 2 found a way round it but then stopped the preview with
+        an error ("Unknown format code 'f'"). The preview now carries on as it should.</li>
+      <li><b>Tools &rarr; Check for updates</b> could say "Couldn't check for a new version" on a PC that was online
+        (a security certificate Windows hadn't fetched yet). It now asks Windows to fetch it, so you'll hear about new
+        versions.</li>
+      <li>Seestar files without a plate solution (for example from the wide-angle camera) no longer open mirrored, and
+        combined stacks from any telescope keep the right way round when you open them again.</li>
+      <li>The telescope name in the information text no longer includes the unit code some telescopes add
+        ("S30 Pro_875f842d" is now "S30 Pro").</li>
+      <li>On smaller laptop screens the About window lost its buttons at the bottom - they now always show.</li>
+    </ul>
+    <h3>New</h3>
+    <ul>
+      <li><b>Tick all</b> and <b>Untick all</b> buttons in <b>Tools &rarr; Combine stacks</b> - quicker with a long
+        list of stacks.</li>
+      <li>Trying to combine Moon stacks now suggests opening your sharpest Moon stack on its own.</li>
+    </ul>
+    <p class="thanks">Thank you to everyone who has tried StellarFITS, reported problems and suggested ideas - the fixes and both new features in this update came from you.</p>
+  </section>
 
   <section class="rel">
     <h2>Beta 2 <small>(0.9 beta 2)</small></h2>
@@ -119,7 +145,7 @@
   <p class="back"><a href="index.html">&larr; Back to StellarFITS</a></p>
 </main>
 <footer>
-  StellarFITS 0.9 beta 2 &middot; Copyright &copy; 2026 Martin Evans &middot; Free to use &middot;
+  StellarFITS 0.9 beta 3 &middot; Copyright &copy; 2026 Martin Evans &middot; Free to use &middot;
   <a href="mailto:support@stellarfits.co.uk">support@stellarfits.co.uk</a>
 </footer>
 </body>

@@ -80,6 +80,7 @@
     <p>StellarFITS switches it off for the rest of the session and carries on without it, so you can keep working. To try again, tick it again under <b>Advanced &rarr; Processing</b>, or restart StellarFITS. Please send us the message (<b>Tools &rarr; Send feedback</b>) so we can fix it.</p>
     <h3>Which file do I open?</h3>
     <p>The stacked FITS file from your telescope (the linear stack, usually .fits or .fit) - not the JPG, PNG or TIFF it also saves, and not single sub-frames.</p>
+    <p>If your telescope's app can process the picture for you (automatic stretch, noise reduction, star fixes) and then export it as FITS, don't use that export - open the raw stack from before that processing. StellarFITS does the stretching, noise reduction and star handling itself, and it works far better from the original data; a file that has already been processed usually looks grey, noisy or over-done.</p>
     <h3>My re-stacked or mosaic file looks noisy or blotchy</h3>
     <p>Files re-stacked from your sub-frames afterwards, and mosaics, are often noisier than the telescope's own stacks, and mosaic panels can have different backgrounds. Keep GraXpert on (it evens out panel joins), and try <b>Calm colour noise</b>, <b>Noise reduction</b> and a slightly lower <b>Nebula brightness</b>.</p>
     <h3>Which filter should I use?</h3>
@@ -95,7 +96,7 @@
   <p class="back"><a href="index.html">&larr; Back to StellarFITS</a> &middot; <a href="whatsnew.html">What's new</a></p>
 </main>
 <footer>
-  StellarFITS 0.9 beta 2 &middot; Copyright &copy; 2026 Martin Evans &middot; Free to use<br>
+  StellarFITS 0.9 beta 3 &middot; Copyright &copy; 2026 Martin Evans &middot; Free to use<br>
   StarNet2 (Nikita Misiura) and GraXpert are separate programs by other authors and are not included.
 </footer>
 </body>
